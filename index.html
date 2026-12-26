@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>وزارة العدل | لوس سانتوس</title>
+<style>
+:root{--navy:#14213d;--navy2:#20375b;--gold:#c9b27c;--bg:#f3f5f8;--ink:#172238;--muted:#68758a;--line:#e1e6ee}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif}
+header{background:linear-gradient(140deg,var(--navy),var(--navy2));color:white;border-bottom:4px solid var(--gold);padding:24px 16px 16px}
+.head{max-width:1100px;margin:auto;text-align:center;display:flex;align-items:center;flex-direction:column;gap:10px}
+.seal{width:180px;height:180px;object-fit:contain;display:block;margin:auto}
+h1{font-size:25px;margin:0}.en{direction:ltr;letter-spacing:2px;font-size:12px;color:#d8e0ec}
+nav{max-width:1100px;margin:20px auto 0;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+button{font:inherit;cursor:pointer}nav button{padding:10px 16px;border:1px solid #ffffff38;border-radius:8px;background:#ffffff12;color:white}
+nav button.active,nav button:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+main{max-width:1100px;margin:28px auto;padding:0 16px}.panel,.welcome,.tile{background:white;border:1px solid var(--line);border-radius:14px;box-shadow:0 5px 20px #17223808}
+.welcome{text-align:center;padding:26px}.welcome p{line-height:2;color:var(--muted);max-width:850px;margin:10px auto 0}
+.section-title{margin:24px 0 14px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tile{padding:20px;text-align:center}.tile button{background:none;border:0;width:100%;color:inherit}.tile .ico{font-size:28px;color:var(--gold)}.tile b{display:block;margin:10px}.tile span{font-size:12px;color:var(--muted);line-height:1.8}
+.panel{padding:22px}.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:flex;flex-direction:column;gap:7px;color:var(--muted);font-size:13px}
+input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;font:inherit;color:var(--ink);background:white}
+textarea{min-height:110px;resize:vertical}.wide{grid-column:1/-1}
+.btn{background:var(--navy);color:white;border:0;border-radius:8px;padding:11px 17px}.btn.gold{background:var(--gold);color:var(--navy)}.btn.light{background:#edf1f6;color:var(--navy)}
+.hidden{display:none!important}.muted,.notice{color:var(--muted);font-size:12px;line-height:1.9}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.tabs button{border:1px solid var(--line);border-radius:8px;padding:9px 13px;background:white}
+.tabs button.active{background:var(--navy);color:white}.entry{border:1px solid var(--line);border-radius:10px;padding:15px;margin:10px 0;background:white}
+.entry h4{margin:0 0 8px}.entry p{white-space:pre-wrap;line-height:1.9}.meta{font-size:12px;color:var(--muted)}
+.actions{display:flex;gap:7px;flex-wrap:wrap}.footer{text-align:center;color:var(--muted);font-size:12px;padding:28px}
+.status{margin-top:12px;padding:10px;border-radius:8px;background:#edf5ee;color:#275c34;display:none}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.form{grid-template-columns:1fr}.wide{grid-column:auto}.seal{width:145px;height:145px}h1{font-size:21px}}
+</style></head>
+<body>
+<header><div class="head">
+<img class="seal" src="/justice-seal.png" alt="شعار دائرة العدل في لوس سانتوس">
+<h1>وزارة العدل — لوس سانتوس</h1><div class="en">LOS SANTOS DEPARTMENT OF JUSTICE</div>
+</div>
+<nav>
+<button class="active" data-page="home">الرئيسية</button>
+<button data-page="requests">الطلبات</button>
+<button data-page="publications">الأحكام والتعاميم</button>
+<button data-page="admin">دخول الإدارة</button>
+</nav></header>
+<main>
+<section id="home" class="page">
+<div class="welcome"><h2>مرحباً بكم في بوابة وزارة العدل</h2>
+<p>تُعنى وزارة العدل في مدينة لوس سانتوس بتنظيم الشؤون القضائية والإشراف على سير الإجراءات العدلية، وترسيخ مبادئ العدل والمساواة، وحفظ الحقوق، وضمان تطبيق الأنظمة واللوائح داخل المدينة. وتشرف الوزارة على المحاكم والقضاة والنيابة العامة، واستقبال الطلبات القضائية والاعتراضات والاستئنافات، وإصدار الأحكام والتعاميم.</p></div>
+<div class="section-title"><h3>خدمات الوزارة</h3></div>
+<div class="grid">
+<div class="tile"><button data-goto="requests"><div class="ico">▤</div><b>تقديم طلب</b><span>تسجيل قضية وطلب محكمة واعتراض واستئناف وشكوى وطلب عام.</span></button></div>
+<div class="tile"><button data-goto="publications"><div class="ico">⚖</div><b>الأحكام والتعاميم</b><span>عرض الأحكام والتعاميم المنشورة رسمياً.</span></button></div>
+<div class="tile"><button data-goto="admin"><div class="ico">♙</div><b>بوابة الموظفين</b><span>دخول الإدارة وإدارة القضاة والمنشورات.</span></button></div>
+</div></section>
+
+<section id="requests" class="page hidden">
+<div class="section-title"><h3>تقديم طلب إلى وزارة العدل</h3></div>
+<div class="panel"><form id="requestForm" class="form">
+<label>نوع الطلب<select name="type" id="requestType" required><option value="">اختر نوع الطلب</option><option>تسجيل قضية</option><option>طلب محكمة</option><option>اعتراض على حكم</option><option>طلب استئناف</option><option>شكوى</option><option>طلب عام</option></select></label>
+<label>اسم مقدم الطلب<input name="name" required maxlength="120"></label>
+<label id="caseLinkWrap" class="wide hidden">رابط ملف القضية<input name="fileLink" id="caseLink" type="url" placeholder="https://..."></label>
+<label class="wide">تفاصيل الطلب<textarea name="details" required maxlength="10000"></textarea></label>
+<div class="wide"><button class="btn gold">إرسال الطلب</button><div id="requestStatus" class="status"></div></div>
+</form><p class="notice">يظهر رابط ملف القضية فقط عند اختيار «تسجيل قضية» أو «طلب محكمة».</p></div></section>
+
+<section id="publications" class="page hidden">
+<div class="section-title"><h3>الأحكام والتعاميم المنشورة</h3></div>
+<div class="tabs"><button class="active" data-filter="all">الكل</button><button data-filter="judgment">الأحكام القضائية</button><button data-filter="circular">التعاميم الرسمية</button></div>
+<div id="publicList"><p class="muted">جارٍ تحميل المنشورات...</p></div>
+</section>
+
+<section id="admin" class="page hidden">
+<div class="section-title"><h3>بوابة الإدارة</h3></div>
+<div id="loginPanel" class="panel" style="max-width:500px;margin:auto">
+<p>أدخل رمز الإدارة للوصول إلى إدارة القضاة والأحكام والتعاميم.</p>
+<form id="loginForm"><label>رمز الدخول<input name="pin" type="password" autocomplete="current-password" required></label><p><button class="btn gold">دخول</button></p><div id="loginError" class="notice"></div></form>
+</div>
+<div id="adminPanel" class="panel hidden">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h3>لوحة التحكم</h3><button id="logoutBtn" class="btn light">تسجيل الخروج</button></div>
+<div class="tabs"><button class="active" data-admin-tab="posts">الأحكام والتعاميم</button><button data-admin-tab="judges">سجل القضاة الخاص</button><button data-admin-tab="requests">الطلبات الواردة</button></div>
+<div id="adminPosts">
+<div class="actions" style="margin:12px 0"><button class="btn gold" id="newJudgment">＋ إضافة حكم</button><button class="btn gold" id="newCircular">＋ إضافة تعميم</button></div>
+<form id="postForm" class="form hidden">
+<input type="hidden" name="id"><input type="hidden" name="kind">
+<label class="wide">العنوان<input name="title" required maxlength="200"></label>
+<label>القاضي / الجهة المصدرة<input name="issuer" required maxlength="150"></label>
+<label>تاريخ الإصدار<input name="date" type="date" required></label>
+<label class="wide">التفاصيل<textarea name="body" required maxlength="20000"></textarea></label>
+<label class="wide">رابط الملف (اختياري)<input name="url" type="url" placeholder="https://..."></label>
+<label class="wide" style="flex-direction:row;align-items:center"><input name="published" type="checkbox" checked style="width:auto"> نشر للزوار</label>
+<div class="wide actions"><button class="btn gold">حفظ المنشور</button><button class="btn light" type="button" id="cancelPost">إلغاء</button></div>
+</form><div id="adminPostList"></div></div>
+<div id="adminJudges" class="hidden"><form id="judgeForm" class="form"><label>اسم القاضي<input name="name" required></label><label>المنصب / الرتبة<input name="rank" required></label><label class="wide">ملاحظات داخلية<textarea name="notes"></textarea></label><div class="wide"><button class="btn gold">إضافة قاضٍ</button></div></form><div id="judgeList"></div></div>
+<div id="adminRequests" class="hidden"><div id="requestList"></div></div>
+</div></section>
+</main>
+<footer class="footer">LOS SANTOS DEPARTMENT OF JUSTICE · NICE CITY ROLEPLAY<br>بوابة خيالية مخصصة لسيرفر FiveM وليست جهة حكومية حقيقية.</footer>
+<script>
+const $=id=>document.getElementById(id);let filter='all',loggedIn=false;
+function go(id){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('hidden',x.id!==id));document.querySelectorAll('nav [data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page===id));if(id==='publications')loadPublications();if(id==='admin')checkAuth();window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('nav [data-page]').forEach(b=>b.onclick=()=>go(b.dataset.page));
+document.querySelectorAll('[data-goto]').forEach(b=>b.onclick=()=>go(b.dataset.goto));
+$('requestType').onchange=()=>{let need=['تسجيل قضية','طلب محكمة'].includes($('requestType').value);$('caseLinkWrap').classList.toggle('hidden',!need);$('caseLink').required=need};
+$('requestForm').onsubmit=async e=>{e.preventDefault();let d=Object.fromEntries(new FormData(e.target));try{await api('/api/requests',{method:'POST',body:JSON.stringify(d)});e.target.reset();$('caseLinkWrap').classList.add('hidden');$('caseLink').required=false;$('requestStatus').textContent='تم استلام طلبك بنجاح.';$('requestStatus').style.display='block'}catch(err){$('requestStatus').textContent=err.message;$('requestStatus').style.display='block'}};
+async function api(url,opts={}){let r=await fetch(url,{...opts,headers:{'Content-Type':'application/json',...(opts.headers||{})},credentials:'same-origin'});let d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'حدث خطأ في الاتصال');return d}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function postCard(p,admin=false){return `<article class="entry"><h4>${esc(p.title)}</h4><div class="meta">${p.kind==='judgment'?'حكم قضائي':'تعميم رسمي'} · ${esc(p.date)} · ${esc(p.issuer)}</div><p>${esc(p.body)}</p>${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">فتح ملف المنشور</a>`:''}${admin?`<div class="actions"><button class="btn light" onclick="editPost('${p.id}')">تعديل</button><button class="btn light" onclick="togglePost('${p.id}')">${p.published?'إلغاء النشر':'نشر'}</button><button class="btn light" onclick="deletePost('${p.id}')">حذف</button></div>`:''}</article>`}
+async function loadPublications(){try{let d=await api('/api/publications');let a=d.items.filter(p=>filter==='all'||p.kind===filter);$('publicList').innerHTML=a.length?a.map(p=>postCard(p)).join(''):'<p class="muted">لا توجد منشورات حالياً.</p>'}catch(e){$('publicList').innerHTML=`<p class="muted">${esc(e.message)}</p>`}}
+document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));loadPublications()});
+async function checkAuth(){try{await api('/api/me');loggedIn=true;$('loginPanel').classList.add('hidden');$('adminPanel').classList.remove('hidden');loadAdmin()}catch{loggedIn=false;$('loginPanel').classList.remove('hidden');$('adminPanel').classList.add('hidden')}}
+$('loginForm').onsubmit=async e=>{e.preventDefault();try{await api('/api/login',{method:'POST',body:JSON.stringify({pin:new FormData(e.target).get('pin')})});$('loginError').textContent='';e.target.reset();checkAuth()}catch(err){$('loginError').textContent=err.message}};
+$('logoutBtn').onclick=async()=>{await api('/api/logout',{method:'POST'});checkAuth()};
+async function loadAdmin(){let [p,j,r]=await Promise.all([api('/api/admin/publications'),api('/api/admin/judges'),api('/api/admin/requests')]);$('adminPostList').innerHTML=p.items.length?p.items.map(x=>postCard(x,true)).join(''):'<p class="muted">لا توجد أحكام أو تعاميم.</p>';$('judgeList').innerHTML=j.items.length?j.items.map(x=>`<article class="entry"><b>${esc(x.name)}</b> — ${esc(x.rank)}<p>${esc(x.notes)}</p><button class="btn light" onclick="deleteJudge('${x.id}')">حذف</button></article>`).join(''):'<p class="muted">لا يوجد قضاة مسجلون.</p>';$('requestList').innerHTML=r.items.length?r.items.map(x=>`<article class="entry"><b>${esc(x.type)}</b><div class="meta">${esc(x.name)} · ${esc(x.created_at)}</div><p>${esc(x.details)}</p>${x.file_link?`<a href="${esc(x.file_link)}" target="_blank" rel="noopener">رابط ملف القضية</a>`:''}<button class="btn light" onclick="deleteRequest('${x.id}')">حذف الطلب</button></article>`).join(''):'<p class="muted">لا توجد طلبات واردة.</p>'}
+function showPostForm(kind,p=null){let f=$('postForm');f.reset();f.classList.remove('hidden');f.elements.id.value=p?.id||'';f.elements.kind.value=kind;f.elements.title.value=p?.title||'';f.elements.issuer.value=p?.issuer||'';f.elements.date.value=p?.date||new Date().toISOString().slice(0,10);f.elements.body.value=p?.body||'';f.elements.url.value=p?.url||'';f.elements.published.checked=p?p.published:true;f.scrollIntoView({behavior:'smooth'})}
+$('newJudgment').onclick=()=>showPostForm('judgment');$('newCircular').onclick=()=>showPostForm('circular');$('cancelPost').onclick=()=>$('postForm').classList.add('hidden');
+$('postForm').onsubmit=async e=>{e.preventDefault();let f=e.target,d=Object.fromEntries(new FormData(f));d.published=f.elements.published.checked;try{if(d.id)await api('/api/admin/publications/'+d.id,{method:'PUT',body:JSON.stringify(d)});else await api('/api/admin/publications',{method:'POST',body:JSON.stringify(d)});f.classList.add('hidden');await loadAdmin();alert('تم حفظ المنشور.')}catch(err){alert(err.message)}};
+window.editPost=async id=>{let d=await api('/api/admin/publications');let p=d.items.find(x=>x.id===id);if(p)showPostForm(p.kind,p)};
+window.togglePost=async id=>{let d=await api('/api/admin/publications');let p=d.items.find(x=>x.id===id);await api('/api/admin/publications/'+id,{method:'PUT',body:JSON.stringify({...p,published:!p.published})});loadAdmin()};
+window.deletePost=async id=>{if(confirm('تأكيد حذف المنشور؟')){await api('/api/admin/publications/'+id,{method:'DELETE'});loadAdmin()}};
+$('judgeForm').onsubmit=async e=>{e.preventDefault();await api('/api/admin/judges',{method:'POST',body:JSON.stringify(Object.fromEntries(new FormData(e.target)))});e.target.reset();loadAdmin()};
+window.deleteJudge=async id=>{if(confirm('حذف سجل القاضي؟')){await api('/api/admin/judges/'+id,{method:'DELETE'});loadAdmin()}};
+window.deleteRequest=async id=>{if(confirm('حذف الطلب؟')){await api('/api/admin/requests/'+id,{method:'DELETE'});loadAdmin()}};
+document.querySelectorAll('[data-admin-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-admin-tab]').forEach(x=>x.classList.toggle('active',x===b));['posts','judges','requests'].forEach(k=>$('admin'+k[0].toUpperCase()+k.slice(1)).classList.toggle('hidden',k!==b.dataset.adminTab))});
+</script></body></html>
